@@ -1,0 +1,25 @@
+{
+  "dataset": "internal-vision-dataset",
+  "image": {
+    "filename": "warehouse_scene_014.jpg",
+    "width": 1280,
+    "height": 720
+  },
+  "exported_at": "2026-04-09T10:12:00.000Z",
+  "annotations": [
+    {
+      "id": "det-0-person",
+      "label": "person",
+      "confidence": 0.93,
+      "bbox": [154, 88, 118, 262],
+      "source": "model"
+    },
+    {
+      "id": "det-1-forklift",
+      "label": "forklift",
+      "confidence": 0.79,
+      "bbox": [640, 290, 280, 210],
+      "source": "manual"
+    }
+  ]
+}
